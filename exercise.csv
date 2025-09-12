@@ -1,0 +1,4 @@
+timestamp,duration_minutes,intensity,patient_id
+2024-01-01 19:00:00,24,vigorous,PATIENT_001
+2024-01-02 07:00:00,36,light,PATIENT_001
+2024-01-03 17:00:00,39,light,PATIENT_001
